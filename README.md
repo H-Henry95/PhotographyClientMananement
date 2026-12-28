@@ -1,58 +1,52 @@
-# PhotographyClientMananement
+# Photography Booking System
 
-A lightweight photography booking studio dashboard built with React and Vite.
+A photography studio dashboard for managing clients, booking pipelines, shoot dates, workflows, communications, and revenue.
 
-## Overview
-
-This app helps photographers manage booking inquiries, client pipelines, shoot dates, workflows, communications, and revenue tracking. All data is stored locally in the browser using `window.storage`, so it works offline and stays private to your device.
+**Live demo:** https://photography-booking-liart.vercel.app
 
 ## Features
 
-- Dashboard showing active bookings, pending actions, upcoming shoots, and revenue
-- Booking pipeline by stage, from inquiry through completed
-- Calendar view with shoot date event cards
-- Create and manage bookings with client contact info, shoot type, price, location, and notes
-- Booking detail view with quick edits, workflow checklist, and communication logs
+- Dashboard for active bookings, pending actions, upcoming shoots, and revenue
+- Booking pipeline from inquiry through completion
+- Calendar view with shoot-date event cards
+- Client contact details, shoot type, price, location, and notes
+- Booking detail editing, workflow checklists, and communication logs
 - Local persistence for bookings and activity
 
-## Tech Stack
+## Tech stack
 
-- React
-- Vite
+- React 18
+- Vite 4
 - JavaScript (JSX)
-- Browser local storage
+- Browser storage; no backend required
 
-## Getting Started
-
-### Install dependencies
+## Run locally
 
 ```bash
 npm install
-```
-
-### Run locally
-
-```bash
 npm run dev
 ```
 
-Open the local server URL shown in the terminal to use the app.
+Open the local URL printed by Vite.
 
-### Build for production
+## Production build
 
 ```bash
 npm run build
+npm run preview
 ```
 
-## Project Structure
+The production output is generated in `dist/`.
 
-- `index.html` – application shell
-- `main.jsx` – React entrypoint
-- `photographer-bookings.jsx` – booking dashboard app
-- `vite.config.js` – Vite configuration
+## Project structure
 
-## Notes
+```text
+index.html                  Application shell
+main.jsx                    React entry point
+photographer-bookings.jsx   Dashboard and application logic
+vite.config.js              Vite configuration
+```
 
-- Data persists locally in the browser.
-- No server or backend is required.
-- Designed for managing photography bookings from inquiry through completion.
+## Data and privacy
+
+The app uses `window.storage` when available and falls back to browser `localStorage`. Booking data stays in the current browser environment; no account, database, or external data service is configured.
